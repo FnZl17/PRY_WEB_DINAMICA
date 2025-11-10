@@ -1,0 +1,36 @@
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
+                <div class="d-flex justify-content-center">
+                    <div class="text-center">
+                        <h1 class="mx-auto my-0 text-uppercase">NiCode</h1>
+                        <h2 class="text-white-50 mx-auto mt-2 mb-5">Estudiante de Programación Web - Nicolás Zurita</h2>
+                        <a class="btn btn-primary" href="../views/about.html" onclick="loadPage(event, this.href)">Conoce más</a>
+                        
+                    </div>
+                </div>
+            </div>
+        </header>
+        <script>
+            function loadPage(event, url){
+                event.preventDefault();
+                const mainContent = document.getElementById('main-content');
+                fetch(url)
+                .then(response => { 
+                    if(!response.ok){
+                        throw new Error('Network response was not ok ' + response.statusText);
+                    }
+                mainContent.innerHTML = '<h2>Cargando...</h2>';
+                return response.text();
+                })
+                .then(html => {
+                    mainContent.innerHTML = html;
+                })
+                .catch(error => {
+                    mainContent.innerHTML = '<h2>Error al cargar la pagina</h2>';
+                    console.error('Hubo un problema con la peticion Fetch:', error);
+                });      
+            }
+            loadPage(new Event('load'), '../views/home.html');
+        </script>
+        </header>

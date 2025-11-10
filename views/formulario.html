@@ -1,0 +1,102 @@
+        <section class="contact-section bg-black">
+            <div class="container px-4 px-lg-5 py-4">
+                <div class="row justify-content-center">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="card h-100">
+                            <div class="card-body text-center p-4">
+                                <i class="fas fa-paper-plane text-primary mb-3 fa-2x"></i>
+                                <h4 class="text-uppercase m-0">Registrar colaborador</h4>
+                                <hr class="my-4 mx-auto" />
+                                <form action="../server.html" method="get" target="_blank">
+                                <table border="1" class="table table-bordered">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2">Ingrese sus datos</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="tablaColaboradores">
+                                        <tr>
+                                        <th>
+                                            <label for="nombreColaborador">Nombre: </label>
+                                        </th>
+                                        <td>
+                                            <input 
+                                            type="text" 
+                                            id="nombreColaborador" 
+                                            name="nombreColaborador"
+                                            pattern="([0-9]{3})(-)([a-z]{5})"
+                                            placeholder="123-nicoz" 
+                                            required>
+                                        </td>
+                                        </tr>
+                                        <tr>
+                                        <th>
+                                            <label for="emailColaborador">Email: </label>
+                                        </th>
+                                        <td>
+                                            <input 
+                                            type="email" 
+                                            id="emailColaborador" 
+                                            name="emailColaborador"
+                                            placeholder="juan@correo.com" 
+                                            required>
+                                        </td>
+                                        </tr>
+                                        <tr>
+                                            <th>
+                                                <label for="contraseña">Contraseña: </label>
+                                            </th>
+                                            <td>
+                                                <input type="password" id="contraseña" name="contraseña" maxlength="10" minlength="2" required>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                        <th>
+                                            <label for="mensajeColaborador">Mensaje: </label>
+                                        </th>
+                                        <td>
+                                            <textarea id="mensajeColaborador" name="mensajeColaborador" rows="4" required></textarea>
+                                        </td>
+                                        </tr>
+                                        <tr>
+                                        <th>
+                                            <label for="cantidadProyectos">Proyectos en los que va a colaborar: </label>
+                                        </th>
+                                        <td>
+                                            <input type="number" id="cantidadProyectos" name="cantidadProyectos" min="1" max="10" required>
+                                        </td>
+                                        </tr>
+                                        <tr>
+                                        <th><label for="actSelect">Actualizaciones: </label></th>
+                                        <td>
+                                            <select name="actualizaciones" id="actSelect" required>
+                                                <option value="" disabled selected>¿Desea recibir actualizaciones?</option>
+                                                <option value="si">Si</option>
+                                                <option value="no">No</option>
+                                            </select>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                    <tfoot>
+                                        <tr>
+                                            <td class="p-4" colspan="2">
+                                                <input type="submit" value="Enviar solicitud" class="btn btn-primary">
+                                                
+                                            </td>
+                                        </tr>
+                                        
+                                    </tfoot>
+                                </table>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="social d-flex justify-content-center">
+                    <a class="mx-2" href="#!"><i class="fab fa-twitter"></i></a>
+                    <a class="mx-2" href="#!"><i class="fab fa-facebook-f"></i></a>
+                    <a class="mx-2" href="#!"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </section>
+        
